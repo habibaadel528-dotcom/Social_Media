@@ -1,0 +1,38 @@
+﻿{
+    "_id":  "69a956b7056bdb7627a8859a",
+    "body":  "test",
+    "privacy":  "public",
+    "user":  {
+                 "_id":  "69a9554e056bdb7627a880be",
+                 "name":  "ayman",
+                 "username":  "ayman1",
+                 "photo":  "https://pub-3cba56bacf9f4965bbb0989e07dada12.r2.dev/linkedPosts/default-profile.png"
+             },
+    "sharedPost":  null,
+    "likes":  [
+
+              ],
+    "createdAt":  "2026-03-05T10:11:03.844Z",
+    "commentsCount":  1,
+    "topComment":  {
+                       "_id":  "69a956dc056bdb7627a885f3",
+                       "content":  "test",
+                       "commentCreator":  {
+                                              "_id":  "69a9554e056bdb7627a880be",
+                                              "name":  "ayman",
+                                              "username":  "ayman1",
+                                              "photo":  "https://pub-3cba56bacf9f4965bbb0989e07dada12.r2.dev/linkedPosts/default-profile.png"
+                                          },
+                       "post":  "69a956b7056bdb7627a8859a",
+                       "parentComment":  null,
+                       "likes":  [
+
+                                 ],
+                       "createdAt":  "2026-03-05T10:11:40.836Z"
+                   },
+    "sharesCount":  0,
+    "likesCount":  0,
+    "isShare":  false,
+    "id":  "69a956b7056bdb7627a8859a",
+    "bookmarked":  false
+}
